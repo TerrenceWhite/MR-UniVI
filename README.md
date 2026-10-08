@@ -1,4 +1,5 @@
-# UniVI
+# MR-UniVI
+Multi-Resolution UniVI
 
 [![Paper](https://img.shields.io/badge/Genome%20Research-10.1101%2Fgr.281431.125-1f5f8b)](https://doi.org/10.1101/gr.281431.125)
 [![Docs](https://readthedocs.org/projects/univi/badge/?version=latest)](https://univi.readthedocs.io/)
